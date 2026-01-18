@@ -1,3 +1,3 @@
  winds
- erarth
+ earth
  # lesson1
